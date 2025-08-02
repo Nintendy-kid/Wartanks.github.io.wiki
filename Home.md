@@ -1,0 +1,2 @@
+Welcome to the Wartanks.github.io wiki!
+This is a wiki about the game so this was a game made in 2 days in JSAnywhere app and here’s some trates of the country’s Germany has th elowest hp but the fasted reload at 5 second reload and 50 hp French is in the mibble 6 second reload 60 hp and British with 8 seconds and 100 hp
